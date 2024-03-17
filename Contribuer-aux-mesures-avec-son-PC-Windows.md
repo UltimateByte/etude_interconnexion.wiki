@@ -6,7 +6,7 @@ En revanche, WSL (Windows Subshell Linux) installé sous Windows 11 montre des d
 
 Il convient donc de réaliser les tests soit sur une version live de Linux, soit en installant WSL sous Windows.
 
-# Méthode 1 : Installer WSL sous Windowws
+# Méthode 1 : Installer WSL sous Windows
 Pré-requis :
 - Assurez-vous que votre BIOS/UEFI aie bien la virtualisation activée (AMD SVM, Intel VT-D) sur votre processeur
 - Assurez-vous que votre Windows soit à jour pour supporter WSL 2 et son installation automatique

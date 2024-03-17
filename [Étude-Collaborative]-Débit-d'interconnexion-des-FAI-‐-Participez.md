@@ -1,19 +1,19 @@
 # Présentation
 
+**Mesurons donc ensemble les débits d'interconnexion entre votre FAI, les autres FAI et fournisseurs de services.**
+
 Nos FAI proposent des débits de plus en plus grands en fibre : de 1 à 8Gbit/s. Mais cette augmentation de débit n'a d'intérêt que si ce débit est exploitable en pratique.
 
-Nos ressentis et avis sont subjectifs, dès lors, comment juger plus fiablement la qualité et les performances des opérateurs ?
-Et bien nous pouvons commencer par cette étude collaborative ! Elle vise à récupérer, regrouper, et mettre en forme des données de mesure objectives faites par les membres de la communauté.
+Nos ressentis et avis étant trop subjectifs, comment juger fiablement de la qualité et des performances de nos opérateurs ?
+Nous pouvons commencer par cette étude collaborative ! Elle vise à regrouper, et mettre en forme des données de mesure objectives faites par les membres de la communauté.
 
 Comme toute étude, elle peut comporter des biais et erreurs de protocole. Si d'autres études de ce type sont entreprises, nous pourrons alors comparer les résultats, déterminer les biais de protocole et nous améliorer. Cette étude est cependant ouverte dès maintenant aux suggestions pour améliorer le protocole de test, les méthodes d'analyse, et ainsi réduire la marge d'erreur et produire des données plus fiables.
 
-Alors ça vous dit ? Mesurons donc ensemble les débits d'interconnexion entre votre FAI, les autres FAI et fournisseurs de services.
-
 ## Objet et protocole de test
 
-L'objet de cette étude est de mesurer les débits TCP montant et descendants entre les différents FAI et les différents prestataires du web. Chacun peut mettre à disposition des serveurs de test ou réaliser des tests depuis son équipement.
+L'objet de cette étude est de mesurer les débits TCP montant et descendants entre les différents FAI et les différents prestataires du web. Chacun peut mettre à disposition des serveurs de test et/ou réaliser des tests depuis ses équipements. Cela vous permet également de vérifier que tout fonctionne comme attendu sur vos équipements.
 
-Afin d'avoir une chance de saturer le noeud d'interconnexion lors du test, il est demandé une connexion descendante minimale de 1Gbit/s.
+Afin d'avoir une chance de saturer le noeud d'interconnexion lors du test, il est demandé une connexion descendante minimale théorique de 1Gbit/s pour que votre test soit utile.
 
 Pour des questions pratiques et de fiabilité des tests, ils seront réalisés à l'aide du programme iperf3 sous Linux ou sous WSL pour Windows.
 
@@ -40,4 +40,4 @@ Additionnellement, pour être recevable, chaque test doit indiquer :
 - Type de lien : Wifi (accepté mini Wifi 6E 160Mhz ou supérieur à moins de 10m), RJ45 1G 2G 2.5G 5G ou 10Gbit/s, SFP 1G, SFP+ 10G, etc.
 
 ### Interprétation
-Les données seront agrégées afin de tenter de mettre en évidence des "patterns" de débit d'interconnexion en fonction des FAI et prestataires.
+Les données seront agrégées afin de tenter de mettre en évidence des liens de relation de débit d'interconnexion en fonction des FAI et prestataires.

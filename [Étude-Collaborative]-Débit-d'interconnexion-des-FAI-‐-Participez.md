@@ -18,21 +18,23 @@ Afin d'avoir une chance de saturer le noeud d'interconnexion lors du test, il es
 Pour des questions pratiques et de fiabilité des tests, ils seront réalisés à l'aide du programme iperf3 sous Linux ou sous WSL pour Windows.
 
 ### Interconnexions mesurées
-- Les fournisseurs d'accès à internet et les fournisseurs de serveurs
-- Les fournisseurs d'accès à internet entre eux (serveur domestique/bureau)
-- Les fournisseurs de serveurs entre eux
+- FAI <> Serveurs
+- FAI <> FAI (serveurs domestiques/bureaux)
+- Serveurs <> Serveurs
 
-### Tests réalisés
-Le trafic IPv4/IPv6/montants/descendants peut emprunter une route différente, être congestionné différemment, et faire varier le débit, et que la connexion lien unique et multi-lien peut montrer des débits différents (en fonction des règles QoS et autres variabilités sur le réseau).
+### Tests d'interconnexion réalisés
 
-Pour mettre cela en lumière, chaque test doit donc être fait :
-- En débit montant et descendant IPv4 et IPv6 `iperf3 -4` `iperf3 -6` `iperf3 -4 -R` `iperf3 -6 -R`
-- En débit montant et descendant avec 8 liens parallèles `iperf3 -4 -P 8` `iperf3 -6 -P 8` `iperf3 -4 -R -P 8` `iperf3 -6 -R -P 8`
+Pour remarquer d'éventuelles différentes entre IPv4 et IPv6 ainsi qu'entre les lines uniques et parallèles, chaque test doit donc être fait :
+- En débit montant et descendant IPv4 et IPv6 : `iperf3 -4` `iperf3 -6` `iperf3 -4 -R` `iperf3 -6 -R`
+- En débit montant et descendant avec 8 liens parallèles : `iperf3 -4 -P 8` `iperf3 -6 -P 8` `iperf3 -4 -R -P 8` `iperf3 -6 -R -P 8`
 
-Pour faciliter les tests, un programme en BASH sera fourni pour mesurer automatiquement les débits sur une liste d'hôtes tenue à jour.
+### Réalisation effective des tests
+
+Pour faciliter les tests, un programme en BASH pour Linux sera fourni pour mesurer automatiquement les débits sur une liste d'hôtes tenue à jour.
+
 Si IPv6 n'est pas disponible, cela sera géré par le script et le test ne se fera qu'en IPv4.
 
-Additionnellement, pour être recevable, chaque test doit indiquer :
+Additionnellement, pour être recevable, un participant doit indiquer pour chaque test :
 - Type de connexion (Datacenter, FTTH, autre)
 - Opérateur / Fournisseur de serveur
 - Offre et débit théorique

@@ -16,7 +16,7 @@ Pré-requis :
 **Guide Microsoft officiel** : https://learn.microsoft.com/fr-fr/windows/wsl/install
 
 ### Paramètres d'installation recommandés
-- Faites "Damarrer" (ou la touche Winwdows)
+- Faites "Démarrer" (ou la touche Winwdows)
 - Tapez "PowerShell"
 - Faites un clic droit sur "PowerShell", puis "Exécuter en tant qu'administrateur"
 - Installez Debian via la commande : `wsl --install -d Debian`. Il sera peut-être nécessaire de redémarrer votre ordinateur.

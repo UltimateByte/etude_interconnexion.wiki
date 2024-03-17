@@ -8,9 +8,9 @@
 
 * Installez NSpeed et lancez-le.
 * Assurez-vous que le service soit accessible sur internet (port par défaut 7333). Idéalement en IPv4 et IPv6
-* Fournissez le hostname ou nom de domaine pointant vers le serveur, ou son IPv4 et IPv6, pour ajout à la liste.
+* Fournissez l'URL d'accès (incluant protocole, port, pour ajout à la liste)
 
-Par simplicité, le serveur doit tourner sur le port par défaut : 7333.
+Pour plus de détails, consultez le Git officiel : https://github.com/nspeed-app/nspeed
 
 # Installation
 

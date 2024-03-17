@@ -17,7 +17,7 @@ Afin d'avoir une chance de saturer le noeud d'interconnexion lors du test, il es
 
 Pour des questions pratiques et de fiabilité des tests, ils seront réalisés à l'aide du programme iperf3 sous Linux ou sous WSL pour Windows.
 
-### Mesures de débits TCP
+### Interconnexions mesurées
 - Les fournisseurs d'accès à internet et les fournisseurs de serveurs
 - Les fournisseurs d'accès à internet entre eux (serveur domestique/bureau)
 - Les fournisseurs de serveurs entre eux
